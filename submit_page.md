@@ -12,7 +12,7 @@ Anyone! Students, teachers, professors, witches, druids, elves, dwarfs, and all 
 
 ## When?
 
-We are continuously OPEN to rolling submissions! Our first issue is planned to be released between late December and early January. Submissions after that date will be considered for the next issue in Spring. 
+Anytime!
 
 ## What?
 
